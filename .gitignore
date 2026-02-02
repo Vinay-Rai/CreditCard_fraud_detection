@@ -1,0 +1,13 @@
+# -------------------------
+# Datasets (IMPORTANT)
+# -------------------------
+data/
+dataset/
+datasets/
+*.csv
+*.xlsx
+*.json
+*.parquet
+*.zip
+
+
